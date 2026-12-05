@@ -5,7 +5,6 @@ def sprawdzenie(liczba, wyl):
         if liczba[i]==wylosowana[i]:
             porown.append('+')
             wylosowana[i]=None
-            przesuniecie+=1
         else:
             porown.append('-')
     for i in range(len(wylosowana)):
