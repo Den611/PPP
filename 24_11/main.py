@@ -1,5 +1,5 @@
 from silnik import start
-from ocena import sprawdzenie2 as fntest
+from ocena import sprawdzenie as fntest
 
 
 def main():
@@ -20,7 +20,7 @@ def main():
             if all(isinstance(x, int) for x in test):
                 print("WIN!!!")
                 break
-            print(test)
+            print("> ")
 
         except Exception as e:
             print(e)
