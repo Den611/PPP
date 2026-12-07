@@ -1,5 +1,5 @@
 from silnik import start
-from ocena import sprawdzenie2 as fntest
+from ocena import sprawdzenie as fntest
 
 
 def main():
